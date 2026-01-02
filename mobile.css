@@ -1,0 +1,306 @@
+:root {
+  --orange: #f37021;
+  --orange-soft: #fff4ec;
+  --gray: #333;
+  --border: #ddd;
+  --bg: #f6f6f6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--gray);
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 12px;
+}
+/* ===== THANG ĐIỂM – HƯỚNG DẪN ===== */
+.score-guide {
+  border-left: 4px solid #f57c00;
+}
+
+.guide-group {
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.guide-group b {
+  display: block;
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.guide-points {
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 2px;
+}
+
+.guide-group small {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+/* MÀU PHÂN LOẠI */
+.guide-group.good {
+  background: #fff3e0;
+  border-left: 4px solid #fb8c00;
+}
+
+.guide-group.ok {
+  background: #e3f2fd;
+  border-left: 4px solid #1e88e5;
+}
+
+.guide-group.bad {
+  background: #ffebee;
+  border-left: 4px solid #e53935;
+}
+
+/* ===== CARD ===== */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 14px;
+  border-left: 5px solid var(--orange);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+/* ===== HEADER ===== */
+header.card {
+  border-left: none;
+  border-top: 5px solid var(--orange);
+  text-align: center;
+}
+
+header h1 {
+  font-size: 18px;
+  margin: 0 0 6px;
+  color: var(--orange);
+}
+
+.sub {
+  font-size: 13px;
+  color: #666;
+}
+
+/* ===== LABEL + INPUT ===== */
+label {
+  font-weight: 600;
+  font-size: 13px;
+  margin-top: 10px;
+  display: block;
+}
+
+input, textarea {
+  width: 100%;
+  margin-top: 4px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  font-size: 14px;
+  background: #fff;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: var(--orange);
+  box-shadow: 0 0 0 2px rgba(243,112,33,0.15);
+}
+
+/* ===== ROW ===== */
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.row > * {
+  flex: 1;
+}
+
+/* ===== SECTION TITLE ===== */
+.section-title {
+  font-weight: 700;
+  color: var(--orange);
+  margin-bottom: 6px;
+  font-size: 15px;
+}
+
+/* ===== TIÊU CHÍ ĐÁNH GIÁ ===== */
+.criteria {
+  background: var(--orange-soft);
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.criteria b {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.criteria small {
+  font-size: 12px;
+  color: #555;
+  display: block;
+  margin-bottom: 8px;
+}
+
+/* ===== SCORE ROW ===== */
+.score-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.score-row span {
+  font-size: 12px;
+}
+
+/* ===== TOTAL ===== */
+/*.total-box {
+  background: #fff;
+  border: 2px dashed var(--orange);
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+}
+
+.total-box b {
+  color: var(--orange);
+  font-size: 16px;
+}*/
+
+/* ===== RADIO / CHECK ===== */
+/*.radio-group {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 8px;
+}
+
+.radio-group label {
+  font-weight: normal;
+  font-size: 14px;
+}*/
+
+/* ===== TỔNG ĐIỂM – CHUNG ===== */
+.total-box {
+  border: 2px dashed var(--orange);
+  border-radius: 12px;
+  padding: 16px;
+  background: #fff7f0;
+  margin-top: 16px;
+}
+
+.total-box b {
+  display: block;
+  text-align: center;
+  color: var(--orange);
+  margin-bottom: 8px;
+}
+
+.total-box p {
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+.radio-group {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 8px;
+}
+
+.radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+
+
+/* ===== TEXTAREA ===== */
+textarea {
+  min-height: 70px;
+  resize: vertical;
+}
+
+/* ===== SIGN ===== */
+.sign {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.sign div {
+  text-align: center;
+  font-size: 13px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  font-size: 12px;
+  color: #777;
+  margin-top: 20px;
+}
+@media (max-width: 991px) {
+
+  .total-box {
+    padding: 14px;
+  }
+
+  .total-box p {
+    font-size: 15px;
+  }
+
+  .radio-group {
+    justify-content: space-around;
+  }
+
+  /* HR – mobile 
+  .hr-result {
+    display: block;
+  }
+
+  .hr-result .left,
+  .hr-result .right {
+    border-left: 3px solid var(--orange);
+    padding-left: 12px;
+    margin-bottom: 16px;
+  }
+}*/
+/* ===== PHÒNG NHÂN SỰ ===== */
+  .hr-options {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+  }
+
+  textarea {
+    min-height: 100px;
+  }
+
+  /* Disable chọn tay nếu đã auto */
+.radio-group input[disabled] {
+  accent-color: var(--orange);
+  cursor: not-allowed;
+}
+
+
+
+

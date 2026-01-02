@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đánh giá năng lực – Mobile</title>
+  <link rel="stylesheet" href="mobile.css">
+  <link rel="stylesheet" href="desktop.css">
+
+</head>
+<body>
+
+<div class="container">
+
+  <header class="card">
+    <h1>Đánh giá năng lực</h1>
+    <p class="sub">Cấp nhân viên – 010/BM.17/NSIP – HCNS</p>
+     <div class="header-right">
+    <img src="img/VAS PORT.png" class="logo">
+  </header>
+
+  <!-- THÔNG TIN CHUNG -->
+  <section class="card">
+    <label>Ngày ban hành</label>
+    <input type="date">
+
+    <label>Ban hành lần</label>
+    <input type="text">
+
+    <label>Thời điểm đánh giá</label>
+    <div class="row">
+      <input type="date">
+    </div>
+
+    <label>Họ và tên</label>
+    <input type="text">
+
+    <label>Mã số NV</label>
+    <input type="text">
+
+    <label>Chức danh</label>
+    <input type="text">
+
+    <label>Đơn vị</label>
+    <input type="text">
+  </section>
+
+  <!-- ===== HƯỚNG DẪN THANG ĐIỂM ===== -->
+<section class="card score-guide">
+  <div class="section-title">THANG ĐIỂM ĐÁNH GIÁ</div>
+
+  <div class="guide-group good">
+    <b>Tốt (A)</b>
+    <div class="guide-points">100 · 90 · 80</div>
+    <small>Ký HĐLĐ / Điều chỉnh lương / Đề bạt (nếu có)</small>
+  </div>
+
+  <div class="guide-group ok">
+    <b>Đáp ứng yêu cầu (B)</b>
+    <div class="guide-points">70 · 60</div>
+    <small>Ký HĐLĐ / Điều chỉnh lương (nếu có)</small>
+  </div>
+
+  <div class="guide-group bad">
+    <b>Yếu (C)</b>
+    <div class="guide-points">50 · 40 · 30 · 20 · 10</div>
+    <small>Gia hạn thử thách / Chấm dứt HĐLĐ</small>
+  </div>
+</section>
+
+
+<!-- ===== TIÊU CHÍ ĐÁNH GIÁ ===== -->
+<section class="card">
+  <div class="section-title">NỘI DUNG ĐÁNH GIÁ</div>
+
+  <!-- 1 -->
+  <div class="criteria">
+    <b>Kết quả công việc</b>
+    <small>Mức độ hoàn thành số lượng công việc được giao / đúng thời hạn / chất lượng</small>
+    <input type="number" placeholder="Tự đánh giá (a)">
+    <input type="number" placeholder="Cấp trên đánh giá (c)">
+    <small>Hệ số (b): <b>3</b></small>
+  </div>
+
+  <!-- 2 -->
+  <div class="criteria">
+    <b>Mức độ chấp hành</b>
+    <small>
+      Tinh thần trách nhiệm / Ý thức tự giác / Tuân thủ giờ làm việc /
+      Mức độ chấp hành các nội quy, qui định của Công ty và mệnh lệnh của cấp trên.
+    </small>
+    <input type="number" placeholder="Tự đánh giá (a)">
+    <input type="number" placeholder="Cấp trên đánh giá (c)">
+    <small>Hệ số (b): <b>2</b></small>
+  </div>
+
+  <!-- 3 -->
+  <div class="criteria">
+    <b>Chuyên cần</b>
+    <small>Chăm chỉ, siêng năng đều đặn trong công việc.</small>
+    <input type="number" placeholder="Tự đánh giá (a)">
+    <input type="number" placeholder="Cấp trên đánh giá (c)">
+    <small>Hệ số (b): <b>1</b></small>
+  </div>
+
+  <!-- 4 -->
+  <div class="criteria">
+    <b>Tinh thần hợp tác</b>
+    <small>
+      Tinh thần đoàn kết nội bộ /
+      Khả năng phối hợp, cộng tác với các bộ phận khác trong Công ty.
+    </small>
+    <input type="number" placeholder="Tự đánh giá (a)">
+    <input type="number" placeholder="Cấp trên đánh giá (c)">
+    <small>Hệ số (b): <b>1</b></small>
+  </div>
+
+  <!-- 5 -->
+  <div class="criteria">
+    <b>Tính tự học hỏi và sáng tạo trong công việc</b>
+    <small>
+      Khả năng học hỏi, đưa ra các ý tưởng, đề xuất mới nhằm đạt hiệu quả cao trong công việc.
+    </small>
+    <input type="number" placeholder="Tự đánh giá (a)">
+    <input type="number" placeholder="Cấp trên đánh giá (c)">
+    <small>Hệ số (b): <b>1</b></small>
+  </div>
+
+  <!-- 6 -->
+  <div class="criteria">
+    <b>Tác phong</b>
+    <small>
+      Ăn mặc gọn gàng, sạch sẽ /
+      Giữ gìn vệ sinh chung và vệ sinh nơi làm việc /
+      Nhanh nhẹn, linh hoạt.
+    </small>
+    <input type="number" placeholder="Tự đánh giá (a)">
+    <input type="number" placeholder="Cấp trên đánh giá (c)">
+    <small>Hệ số (b): <b>1</b></small>
+  </div>
+
+  <!-- 7 -->
+  <div class="criteria">
+    <b>Sử dụng trang thiết bị, tài sản</b>
+    <small>
+      Sử dụng thành thạo các máy móc thiết bị /
+      Có tinh thần sử dụng tiết kiệm tài sản của Công ty.
+    </small>
+    <input type="number" placeholder="Tự đánh giá (a)">
+    <input type="number" placeholder="Cấp trên đánh giá (c)">
+    <small>Hệ số (b): <b>1</b></small>
+  </div>
+
+</section>
+
+
+
+<section class="card">
+  <b>TỔNG ĐIỂM</b>
+
+  <section class="card total-box self">
+    <div class="bt">
+<b>TỔNG ĐIỂM – TỰ ĐÁNH GIÁ</b>
+    </div>
+    
+    <p><span class="total-score">0</span> điểm</p>
+
+    <div class="radio-group">
+      <label><input type="radio" name="self-rank" value="A"> A</label>
+      <label><input type="radio" name="self-rank" value="B"> B</label>
+      <label><input type="radio" name="self-rank" value="C"> C</label>
+    </div>
+  </section>
+
+  <section class="card total-box manager">
+    <b>TỔNG ĐIỂM – CẤP TRÊN</b>
+    <p><span class="total-score">0</span> điểm</p>
+
+    <div class="radio-group">
+      <label><input type="radio" name="manager-rank" value="A"> A</label>
+      <label><input type="radio" name="manager-rank" value="B"> B</label>
+      <label><input type="radio" name="manager-rank" value="C"> C</label>
+    </div>
+  </section>
+
+  <small>* Cá nhân tự đánh giá trước và trình cho Cấp trên đánh giá.</small>
+</section>
+
+<section class="card">
+  <div class="section-title">1. NHẬN XÉT CỦA NGƯỜI TỰ ĐÁNH GIÁ</div>
+  <label>Ưu điểm</label>
+  <textarea></textarea>
+  <label>Khuyết điểm</label>
+  <textarea></textarea>
+</section>
+
+<section class="card">
+  <div class="section-title">2. NHẬN XÉT CỦA CẤP TRÊN</div>
+  <label>Ưu điểm</label>
+  <textarea></textarea>
+  <label>Khuyết điểm</label>
+  <textarea></textarea>
+</section>
+
+<section class="card">
+  <div class="section-title">3. ĐỀ NGHỊ CỦA CẤP TRÊN (Nếu có)</div>
+
+  <label>Đề bạt vào vị trí công việc mới</label>
+  <input type="text">
+
+  <label>Áp dụng từ ngày</label>
+  <input type="date">
+
+  <label>Mức lương mới</label>
+  <input type="text">
+
+  <label>Áp dụng từ ngày</label>
+  <input type="date">
+</section>
+
+<section class="card">
+  <div class="section-title">4. KẾT QUẢ & ĐỀ NGHỊ PHÒNG NHÂN SỰ</div>
+
+  <label>Điểm trung bình</label>
+  <input type="number">
+
+  <label>Xếp loại</label>
+  <div class="radio-group">
+    <label><input type="radio" name="hr"> A</label>
+    <label><input type="radio" name="hr"> B</label>
+    <label><input type="radio" name="hr"> C</label>
+  </div>
+
+  <label>Đề nghị</label>
+ <div class="hr-options">
+  <label><input type="checkbox"> 12 tháng</label>
+  <label><input type="checkbox"> 24 tháng</label>
+  <label><input type="checkbox"> 36 tháng</label>
+  <label><input type="checkbox"> Không xác định thời gian</label>
+</div>
+
+  <label>Khác</label>
+  <textarea></textarea>
+</section>
+
+
+</div>
+
+<script src="mobile.js"></script>
+</body>
+</html>

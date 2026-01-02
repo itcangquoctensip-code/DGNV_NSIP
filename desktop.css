@@ -1,0 +1,39 @@
+@media (min-width: 992px) {
+
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .criteria {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 12px;
+    align-items: center;
+  }
+
+  .criteria small {
+    grid-column: 1 / -1;
+  }
+
+  .radio-group {
+    justify-content: flex-start;
+  }
+
+  .total-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+}
+/* ===== NHÂN SỰ ===== */
+  .hr-options {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    align-items: center;
+  }
+
+  textarea {
+    min-height: 100px;
+  }
