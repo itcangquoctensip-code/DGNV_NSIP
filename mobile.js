@@ -23,6 +23,13 @@
 
       if (inputs.length < 2 || !bEl) return;
 
+      // ép không âm ngay tại input
+      inputs.forEach(input => {
+        if (input.value !== "" && input.value < 0) {
+          input.value = 0;
+        }
+      });
+
       const a = toNumber(inputs[0].value); // tự đánh giá
       const c = toNumber(inputs[1].value); // cấp trên
       const b = toNumber(bEl.textContent); // hệ số
@@ -41,7 +48,7 @@
 
     // hiển thị tổng điểm
     const scoreEl = box.querySelector(".total-score");
-    if (scoreEl) scoreEl.textContent = score;
+    if (scoreEl) scoreEl.textContent = Math.round(score);
 
     // auto chọn A / B / C
     const rank = getRank(score);
@@ -49,6 +56,21 @@
       radio.checked = radio.value === rank;
     });
   }
+
+  // ===== CHECKBOX: CHỈ CHỌN 1 =====
+  document.querySelectorAll(".hr-options").forEach(group => {
+    const checkboxes = group.querySelectorAll("input[type='checkbox']");
+
+    checkboxes.forEach(cb => {
+      cb.addEventListener("change", function () {
+        if (this.checked) {
+          checkboxes.forEach(other => {
+            if (other !== this) other.checked = false;
+          });
+        }
+      });
+    });
+  });
 
   // lắng nghe mọi thay đổi input
   document.addEventListener("input", calculate);
