@@ -45,7 +45,7 @@ header.card {
 }
 
 header h1 {
-  font-size: 18px;
+  font-size: 40px;
   margin: 0 0 6px;
   color: var(--orange);
 }
@@ -273,6 +273,37 @@ textarea:focus {
   margin: 0;
   accent-color: var(--orange);
 }
+ /* ================= BUTTON SUBMIT AND DELETE ================= */
+.button-group {
+  display: flex;
+  gap: 12px;          /* thay cho margin trái/phải */
+  margin-top: 16px;
+  
+}
+.button-submit,
+.button-delete {
+  flex: 1;            /* 2 nút bằng nhau */
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;   /* 200 hơi mờ, 600 rõ hơn */
+  text-align: center;
+  cursor: pointer;
+  border: none;
+}
+
+/* Nút Gửi */
+.button-submit {
+  background-color: var(--orange);
+  color: #fff;
+}
+
+/* Nút Xóa */
+.button-delete {
+  background-color: #e0e0e0;
+  color: #333;
+}
+
 
 /* ================= TEXTAREA ================= */
 textarea {
@@ -345,6 +376,13 @@ footer,
     text-align: center;
     font-weight: 600;
   }
+/* =css khi nhập max */
+.input-max-warning {
+  border-color: #e53935 !important;
+  background-color: #ffebee;
+}
+
+
   /* ===== SCORE ROW ===== */
   .score-row {
     grid-template-columns: 1fr 1fr;
@@ -436,4 +474,25 @@ footer,
       box-shadow: 0 10px 30px rgba(0,0,0,0.08);
     }
   }
+}
+
+
+
+/* KHÔNG SỬA  */
+.field {
+  margin-bottom: 12px;
+}
+
+.field label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
 }
