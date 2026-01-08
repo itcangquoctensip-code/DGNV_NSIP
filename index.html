@@ -20,32 +20,36 @@
      <div class="header-right">
     <img src="img/VAS PORT.png" class="logo">
   </header>
+<!-- THÔNG TIN CHUNG -->
+<section class="card info-card">
+  <div class="info-header">
 
-  <!-- THÔNG TIN CHUNG -->
-  <section class="card">
-  <label>Ngày ban hành</label>
-  <input type="date" value="2024-01-01" readonly>
+    <!-- AVATAR -->
+    <div class="avatar">
+      <img id="empAvatar" hidden>
+      <span id="avatarPlaceholder">Ảnh<br>NV</span>
+    </div>
 
-  <label>Ban hành lần</label>
-  <input type="text" value="01" readonly>
+    <!-- THÔNG TIN -->
+    <div class="info-content">
+      <div class="emp-name" id="hoTen">—</div>
 
-  <label>Thời điểm đánh giá</label>
-  <div class="row">
-    <input type="date" value="2024-06-01" readonly>
+      <div class="emp-inline">
+        <div class="Manv"><span>Mã NV: <b id="maNV">—</b></span></div>
+        <div class="BP"> <span>Bộ phận: <b id="donVi">—</b></span></div>
+       <div class="GT">  <span>Giới tính: <b id="gioiTinh">—</b></span></div>
+  <div class="Bỉthday">  <span>Ngày sinh: <b id="ngaySinh">—</b></span></div>
+      
+      </div>
+    </div>
+<div style="margin:12px 0; text-align:right">
+  <button class="button-load-submit" onclick="loadTestData()">
+    Load dữ liệu
+  </button>
+</div>
   </div>
-
-  <label>Họ và tên</label>
-  <input type="text" value="Nguyen Van A" readonly>
-
-  <label>Mã số NV</label>
-  <input type="text" value="02250105" readonly>
-
-  <label>Chức danh</label>
-  <input type="text" value="Nhân viên" readonly>
-
-  <label>Đơn vị</label>
-  <input type="text" value="Phòng IT" readonly>
 </section>
+
 
 
   <!-- ===== HƯỚNG DẪN THANG ĐIỂM ===== -->
@@ -255,5 +259,7 @@
 <script src="mobile.js"></script>
 <SCript src="config.js"></SCript>
 <script src="App.js"></script>
+<script src="test-info-card.js"></script>
+
 </body>
 </html>
