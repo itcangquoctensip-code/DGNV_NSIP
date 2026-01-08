@@ -55,6 +55,74 @@ header h1 {
   color: #666;
 }
 
+/* ================= THÔNG TIN NHÂN VIÊN ================= */
+.info-header {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.info-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.emp-name {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--orange);
+  margin-bottom: 4px;
+}
+
+.emp-inline {
+  font-size: 12.5px;
+  color: #555;
+  line-height: 1.4;
+}
+
+.emp-inline b {
+  font-weight: 600;
+  color: #333;
+}
+
+/* AVATAR */
+.avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 2px solid var(--orange);
+  background: var(--orange-soft);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  color: var(--orange);
+  overflow: hidden;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ================= BUTTON LOAD ================= */
+.button-load-submit {
+  background-color: var(--orange);
+  color: #000;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  width: 100%;
+}
+
+.button-load-submit:hover {
+  background-color: var(--orange-soft);
+}
+
 /* ================= LABEL + INPUT ================= */
 label {
   font-weight: 600;
@@ -79,16 +147,6 @@ textarea:focus {
   outline: none;
   border-color: var(--orange);
   box-shadow: 0 0 0 2px rgba(243,112,33,0.15);
-} 
-
-/* ================= ROW ================= */
-.row {
-  display: flex;
-  gap: 12px;
-}
-
-.row > * {
-  flex: 1;
 }
 
 /* ================= SECTION TITLE ================= */
@@ -157,19 +215,14 @@ textarea:focus {
 .criteria small {
   font-size: 12px;
   color: #555;
-  display: block;
   margin-bottom: 8px;
+  display: block;
 }
 
-/* ================= SCORE ROW ================= */
-.score-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 10px;
-}
-
-.score-row span {
-  font-size: 12px;
+/* ================= INPUT WARNING ================= */
+.input-max-warning {
+  border-color: #e53935 !important;
+  background-color: #ffebee;
 }
 
 /* ================= TOTAL BOX ================= */
@@ -179,20 +232,17 @@ textarea:focus {
   background: #fff;
   border: 2px dashed var(--orange);
   margin-top: 16px;
-
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
 }
 
-/* Title */
 .total-box b {
   font-size: 14px;
   margin-bottom: 6px;
 }
 
-/* Score */
 .total-box p {
   font-size: 24px;
   font-weight: 700;
@@ -204,7 +254,6 @@ textarea:focus {
   font-weight: 800;
 }
 
-/* ================= TOTAL ROLE ================= */
 .total-box.self {
   border-color: var(--orange);
   background: linear-gradient(180deg, #fff7f0, #ffffff);
@@ -247,10 +296,6 @@ textarea:focus {
   accent-color: #1e88e5;
 }
 
-.radio-group input[disabled] {
-  cursor: not-allowed;
-}
-
 /* ================= HR OPTIONS ================= */
 .hr-options {
   display: grid;
@@ -270,40 +315,38 @@ textarea:focus {
 .hr-options input[type="checkbox"] {
   width: 16px;
   height: 16px;
-  margin: 0;
   accent-color: var(--orange);
 }
- /* ================= BUTTON SUBMIT AND DELETE ================= */
+
+/* ================= BUTTON GROUP ================= */
 .button-group {
   display: flex;
-  gap: 12px;          /* thay cho margin trái/phải */
+  gap: 12px;
   margin-top: 16px;
-  
 }
+
 .button-submit,
 .button-delete {
-  flex: 1;            /* 2 nút bằng nhau */
+  flex: 1;
   padding: 12px;
   border-radius: 8px;
   font-size: 14px;
-  font-weight: 600;   /* 200 hơi mờ, 600 rõ hơn */
-  text-align: center;
+  font-weight: 600;
   cursor: pointer;
   border: none;
 }
 
-/* Nút Gửi */
 .button-submit {
   background-color: var(--orange);
   color: #fff;
+  text-align: center;
 }
 
-/* Nút Xóa */
 .button-delete {
   background-color: #e0e0e0;
   color: #333;
+   text-align: center;
 }
-
 
 /* ================= TEXTAREA ================= */
 textarea {
@@ -311,259 +354,84 @@ textarea {
   resize: vertical;
 }
 
-/* ================= SIGN ================= */
-.sign {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
-}
-
-.sign div {
-  text-align: center;
-  font-size: 13px;
-}
-
-/* ================= FOOTER ================= */
-footer,
-.card small {
-  text-align: center;
-  font-size: 12px;
-  color: #666;
-  margin-top: 12px;
-}
-
-/* ================= HOVER (DESKTOP) ================= */
+/* ================= HOVER ================= */
 @media (hover: hover) {
+  .card,
   .total-box {
     transition: transform 0.2s ease, box-shadow 0.2s ease;
   }
 
+  .card:hover,
   .total-box:hover {
     transform: translateY(-2px);
-    box-shadow: 0 10px 28px rgba(0,0,0,0.08);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
   }
 }
 
 /* ================= DESKTOP ================= */
 @media (min-width: 992px) {
-
-  /* ===== BODY & CONTAINER ===== */
   body {
     font-size: 15px;
     line-height: 1.6;
   }
 
-  .container {
-    max-width: 1200px;
-    padding: 28px;
+ .container {
+    max-width: 960px;   /* 👈 quan trọng */
+    padding: 24px;
   }
 
-  /* ===== CARD (GIỮ DẠNG 1 CỘT, KHÔNG CHIA GRID) ===== */
-  .card {
-    padding: 20px;
-    border-radius: 16px;
-  }
-
-  /* ===== ROW ===== */
-  .row {
-    gap: 24px;
-  }
-
-  /* ===== CRITERIA ===== */
-.criteria input[type="number"] {
-    width: 100%;
-    height: 42px;          /* cùng chiều cao */
+  .criteria input[type="number"] {
+    height: 42px;
     text-align: center;
     font-weight: 600;
+    
   }
-/* =css khi nhập max */
-.input-max-warning {
-  border-color: #e53935 !important;
-  background-color: #ffebee;
-}
-
-
-  /* ===== SCORE ROW ===== */
-  .score-row {
-    grid-template-columns: 1fr 1fr;
-    gap: 14px;
+  .criteria input::placeholder {
+    font-size: 13px;
+    color: #888;
   }
 
-  /* ===== HR OPTIONS (CHECKBOX) ===== */
   .hr-options {
     grid-template-columns: repeat(4, 1fr);
     gap: 20px;
   }
-
-  .hr-options label {
-    font-size: 15px;
-  }
-
-  /* ===== TỔNG ĐIỂM – WRAPPER RIÊNG ===== */
-  .total-wrapper {
+  /* ===== THANG ĐIỂM – CHIA 3 CỘT ===== */
+  .score-guide {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 28px;
-    align-items: stretch;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
   }
 
-  .total-wrapper > b,
-  .total-wrapper > small {
+  /* Tiêu đề chiếm nguyên hàng */
+  .score-guide .section-title {
     grid-column: 1 / -1;
   }
 
-  /* ===== TOTAL BOX ===== */
-  .total-box {
-    padding: 28px;
-    border-radius: 18px;
+  /* Mỗi nhóm điểm gọn lại */
+  .guide-group {
+    margin-bottom: 0; /* bỏ margin dọc */
+  }
+  .guide-group small {
+    font-size: 11px;
+
+}
+ /* ===== 2 CỘT CHẤM ĐIỂM TRÊN DESKTOP ===== */
+  .criteria {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 16px;
   }
 
-  .total-box b {
-    font-size: 15px;
+  /* Tiêu đề & mô tả chiếm nguyên hàng */
+  .criteria > b,
+  .criteria > small {
+    grid-column: 1 / -1;
   }
 
-  .total-box p {
-    font-size: 26px;
+  /* Input gọn hơn trên desktop */
+  .criteria input[type="number"] {
+    height: 42px;
+    text-align: center;
+    font-weight: 600;
   }
-
-  .total-box p span {
-    font-size: 42px;
-  }
-
-  /* ===== RADIO ===== */
-  .radio-group {
-    justify-content: flex-start;
-    gap: 32px;
-  }
-
-  .radio-group label {
-    font-size: 16px;
-  }
-
-  .radio-group input[type="radio"] {
-    transform: scale(1.15);
-  }
-
-  /* ===== SIGN ===== */
-  .sign {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 24px;
-  }
-
-  .sign div {
-    font-size: 14px;
-  }
-
-  /* ===== FOOTER / NOTE ===== */
-  footer,
-  .card small {
-    font-size: 13px;
-    margin-top: 16px;
-  }
-
-  /* ===== HOVER DESKTOP ===== */
-  @media (hover: hover) {
-    .card,
-    .total-box {
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .card:hover,
-    .total-box:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-    }
-  }
-}
-
-
-
-/* KHÔNG SỬA  */
-.field {
-  margin-bottom: 12px;
-}
-
-.field label {
-  font-weight: 600;
-  display: block;
-  margin-bottom: 4px;
-}
-
-.field input,
-.field textarea {
-  width: 100%;
-  padding: 10px;
-  border-radius: 8px;
-  border: 1px solid #ddd;
-}
-
-
-/* ================= test ================= */
-.info-header {
-  display: flex;
-  gap: 14px;
-  align-items: center;
-}
-
-.info-content {
-  flex: 1;
-  min-width: 0;
-}
-
-.emp-name {
-  font-size: 16px;
-  font-weight: 700;
-  color: var(--orange);
-  margin-bottom: 4px;
-}
-
-/* DÒNG THÔNG TIN GỘP */
-.emp-inline {
-  display: block;
-  gap: 6px;
-  font-size: 12.5px;
-  color: #555;
-  line-height: 1.4;
-  
-}
-
-.emp-inline span b {
-  font-weight: 600;
-  color: #333;
-}
-
-/* AVATAR GIỮ NGUYÊN */
-.avatar {
-  width: 64px;
-  height: 64px;
-  border-radius: 50%;
-  border: 2px solid var(--orange);
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 11px;
-  text-align: center;
-  color: var(--orange);
-  background: var(--orange-soft);
-}
-
-.avatar img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.button-load-submit{
-  background-color: var(--orange);
-  color: #000000;
-  padding: 6px 12px;
-  border: var(--orange);
-  border-radius: 6px;
-  font-size: 12px;
-  font-weight: 600;
-  cursor: pointer;
-  width: 100%;
-}
-.button-load-submit:hover {
-  background-color: var(--orange-soft);
 }
